@@ -10,5 +10,5 @@ The checkpoint this recipe serves, TensorFold/GLM-5.3-Flash-MLX-4bit-MTP, is a c
 and carries the MIT licence (copyright Z.AI Co., Ltd); the recipe downloads it from Hugging Face and does not
 redistribute weights.
 
-The quality suite and decode ruler are the Spark recipe's (BobClawblaw/qwen38-flashnext-int4mixed-2x-dgx-sparks),
+The quality suite and decode ruler are the Spark recipe's (cantkow/qwen38-flashnext-int4mixed-2x-dgx-sparks),
 cloned at a pinned commit under .external/ and run there; nothing of them is copied into this tree.

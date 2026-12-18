@@ -13,11 +13,11 @@ GLM-5.3-Flash MLX 4-bit on one 256 GB M5 Ultra, served by TensorFold's native en
     (`GLM_LOAD_LIMIT_GB`, or the MTP head is dropped), thinking on at effort High, the checkpoint's sampling.
   - `up` refuses when `sysctl iogpu.wired_limit_mb` is under `wired_limit_mb` (225000): at the default the model is
     evicted mid-request and decode stalls (README, Steadiness).
-  - Measured on 1.2.5 with the recipe harness (github.com/BobClawblaw/recipe-harness, target `glm53-m5`):
+  - Measured on 1.2.5 with the recipe harness (github.com/recipe-harness, target `glm53-m5`):
     `evidence/2026-11-09-1.2.5/`. Leaderboard entry on tensorfold.dev/benchmarks from the same build plus the
     board-suite port (community-v1).
 - Open:
-  - Published: https://github.com/BobClawblaw/glm53-flash-mlx4bit-m5-ultra (public).
+  - Published: https://github.com/cantkow/glm53-flash-mlx4bit-m5-ultra (public).
   - The quality suite has not run on 1.2.5 (the user says when); the 1.0.5 line's receipts stay under
     `evidence/2026-10-10-*` and the README says which build they measured.
   - Structured output and `tool_choice` required/named: 400, the Metal GLM backend has no token grammar support.

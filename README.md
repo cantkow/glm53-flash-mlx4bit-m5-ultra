@@ -28,8 +28,8 @@ Two settings outside the engine's defaults make a one-Mac load work:
    command; it resets at reboot ([Steadiness](#steadiness)).
 
 The orchestrator is stdlib-only Python (`python3 -m mac`). Speed and serving checks come from the
-[recipe harness](https://github.com/BobClawblaw/recipe-harness) (target `glm53-m5`); the quality suite and decode
-ruler are the [Qwen3.8 Spark recipe's](https://github.com/BobClawblaw/qwen38-flashnext-int4mixed-2x-dgx-sparks).
+[recipe harness](https://recipes.c21r.com) (target `glm53-m5`); the quality suite and decode
+ruler are the [Qwen3.8 Spark recipe's](https://github.com/cantkow/qwen38-flashnext-int4mixed-2x-dgx-sparks).
 Every number below has a file under [`evidence/`](evidence/).
 
 ## Measured on this Mac
@@ -145,7 +145,7 @@ On 1.2.5 the suite's exactness checks pass ([`evidence/2026-11-09-1.2.5/quick/re
 ## Quick start
 
 ```bash
-git clone https://github.com/BobClawblaw/glm53-flash-mlx4bit-m5-ultra.git && cd glm53-flash-mlx4bit-m5-ultra
+git clone https://github.com/cantkow/glm53-flash-mlx4bit-m5-ultra.git && cd glm53-flash-mlx4bit-m5-ultra
 pip install -U huggingface_hub            # the hf CLI that downloads the weights (public, no token)
 sudo sysctl iogpu.wired_limit_mb=225000   # the GPU wired ceiling (Steadiness); resets at reboot
 python3 -m mac validate                   # the settings and the guards, touches nothing
